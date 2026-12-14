@@ -1,0 +1,32 @@
+{
+  "name": "Little Ayah – Quran for Kids",
+  "short_name": "Little Ayah",
+  "description": "A calm, professional Quran learning experience designed for young children and their parents. Touch words to hear them, follow along, and grow a garden of practice.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1d3028",
+  "theme_color": "#1d3028",
+  "categories": ["education", "kids", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
